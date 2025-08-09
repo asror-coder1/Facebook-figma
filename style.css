@@ -1,0 +1,287 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Header style */
+.header {
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo image */
+.header img {
+  height: 30px;
+}
+
+/* All icons spacing */
+.header__img img {
+  height: 28px;
+  margin: 0 8px;
+  cursor: pointer;
+}
+
+/* Search button */
+/* Search box style */
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #f0f2f5;
+  padding: 6px 10px;
+  border-radius: 20px;
+  gap: 6px;
+}
+
+.search-box .search-icon {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+  width: 150px;
+  color: #333;
+}
+
+.sidebar {
+  width: 250px;
+  background: white;
+  padding: 20px;
+  border-right: 1px solid #ccc;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.search {
+  width: 100%;
+  padding: 8px;
+  margin: 15px 0;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+}
+
+.create-btn {
+  width: 100%;
+  background-color: #1877f2;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+
+.nav-list,
+.shortcuts ul {
+  list-style: none;
+}
+
+.nav-list li,
+.shortcuts li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.feed {
+  background-color: #f5f5f5;
+  flex: 1;
+  padding: 20px;
+}
+
+.stories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.story {
+  background: white;
+  padding: 10px;
+  width: 110px;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.story img {
+  width: 100%;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 5px;
+}
+
+.post-box {
+  background: #ffffff;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.post-box input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  margin: 10px 0;
+}
+
+.post-options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.post-options div {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.post {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.post-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.post-img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.rightbar {
+  width: 300px;
+  background: white;
+  padding: 20px;
+  border-left: 1px solid #ccc;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.friend-requests h4,
+.contacts h4,
+.news h4 {
+  font-size: 15px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.request {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.request-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.request-buttons {
+  display: flex;
+  gap: 5px;
+}
+
+.confirm {
+  background: #1877f2;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.delete {
+  background: #e4e6eb;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.contacts ul,
+.news ul {
+  list-style: none;
+  font-size: 14px;
+}
+
+.contacts li,
+.news li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+
+.contacts li img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+.li img {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.news {
+  width: 50px;
+  height: 50px;
+  border-radius: 3px;
+}
+
+.box__ota {
+  background-color: #ffffff;
+}
+
+.box {
+  height: 50px;
+  width: 50px;
+  background-color: #f5f5f5;
+  color: white;
+  border-radius: 100%;
+  cursor: pointer;
+  text-align: center;
+  line-height: 50px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+}
